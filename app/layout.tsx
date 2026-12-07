@@ -51,7 +51,7 @@ export default function RootLayout({
     name: 'MIGHTYSCAPE PRIVATE LIMITED',
     alternateName: 'MIGHTYSCAPE',
     url: 'https://mightyscape.com',
-    logo: '/image/Artboard%201.png',
+    logo: 'https://mightyscape.com/image/mightyscape-logo-r.webp',
     description: 'Leading software development company in Kerala, India, specialising in IPTV and OTT platform solutions, mobile and web app development, digital signage solutions, DRM, CDN, and custom software development services.',
     address: {
       '@type': 'PostalAddress',

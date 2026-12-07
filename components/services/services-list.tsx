@@ -10,7 +10,8 @@ const services = [
     icon: Code,
     color: "bg-chart-1/10",
     textColor: "text-chart-1",
-    image: "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/3183150/
+    image: "/image/services/custom-software-development.webp",
     features: [
       "Full-stack web application development",
       "Native and cross-platform mobile apps",
@@ -29,7 +30,8 @@ const services = [
     icon: Cloud,
     color: "bg-chart-2/10",
     textColor: "text-chart-2",
-    image: "https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/1181271/
+    image: "/image/services/cloud-devops.webp",
     features: [
       "Cloud migration planning and execution",
       "Infrastructure as Code (IaC) implementation",
@@ -48,7 +50,8 @@ const services = [
     icon: Palette,
     color: "bg-chart-3/10",
     textColor: "text-chart-3",
-    image: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/196644/
+    image: "/image/services/ui-ux-design.webp",
     features: [
       "User research and persona development",
       "Information architecture planning",
@@ -67,7 +70,8 @@ const services = [
     icon: Shield,
     color: "bg-chart-4/10",
     textColor: "text-chart-4",
-    image: "https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/5380642/
+    image: "/image/services/drm-secure-streaming.webp",
     features: [
       "Multi-DRM implementation (Widevine, PlayReady, FairPlay)",
       "Token-based authentication",
@@ -86,7 +90,8 @@ const services = [
     icon: GitBranch,
     color: "bg-chart-5/10",
     textColor: "text-chart-5",
-    image: "https://images.pexels.com/photos/1181345/pexels-photo-1181345.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/1181345/
+    image: "/image/services/enterprise-integration.webp",
     features: [
       "API design and development",
       "Microservices architecture",

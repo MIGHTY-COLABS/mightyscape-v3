@@ -9,22 +9,25 @@ const culturePoints = [
     title: "Innovation Mindset",
     description:
       "We encourage creative thinking and exploration of new technologies to stay ahead of the curve.",
-    image:
-      "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/7580637/
+    image: "/image/team-culture/innovation.webp",
+    imageAlt: "Colleagues sharing ideas around a conference table",
   },
   {
     title: "Continuous Learning",
     description:
       "We invest in our team's growth through training, conferences, and knowledge sharing sessions.",
-    image:
-      "https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/4308091/
+    image: "/image/team-culture/learning.webp",
+    imageAlt: "Two coworkers reviewing a project together on a laptop",
   },
   {
     title: "Work-Life Balance",
     description:
       "We value downtime and personal well-being, knowing it leads to better creativity and productivity.",
-    image:
-      "https://images.pexels.com/photos/3182833/pexels-photo-3182833.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+    // Source: https://www.pexels.com/photo/7580785/
+    image: "/image/team-culture/balance.webp",
+    imageAlt: "Coworkers taking a break to celebrate a birthday",
   },
 ];
 
@@ -47,8 +50,9 @@ export default function TeamCulture() {
                 <div className="aspect-video relative">
                   <Image
                     src={point.image}
-                    alt={point.title}
+                    alt={point.imageAlt}
                     fill
+                    sizes="(min-width: 768px) 33vw, 100vw"
                     className="object-cover"
                   />
                 </div>

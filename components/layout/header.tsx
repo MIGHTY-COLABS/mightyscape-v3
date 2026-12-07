@@ -36,7 +36,7 @@ export default function Header() {
     >
       <div className="container header-layout">
         <Link href="/" className="brand-link" onClick={() => setMobileMenuOpen(false)}>
-          <Image src="/image/mightyscape-dark-wordmark.png" alt="MIGHTYSCAPE" width={1920} height={320} className="brand-image" priority />
+          <Image src="/image/mightyscape-logo-r.webp" alt="MIGHTYSCAPE" width={2172} height={724} className="brand-image" priority />
         </Link>
         <button
           ref={menuButton}

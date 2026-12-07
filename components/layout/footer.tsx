@@ -31,10 +31,10 @@ export default function Footer() {
           <div>
             <Link href="/" className="footer-brand mb-6">
               <Image
-                src="/image/mightyscape-dark-wordmark.png"
+                src="/image/mightyscape-logo-r.webp"
                 alt="MIGHTYSCAPE - Leading Software Development Company in Kerala"
-                width={1920}
-                height={320}
+                width={2172}
+                height={724}
                 className="brand-image"
               />
             </Link>

@@ -67,8 +67,9 @@ export default function AboutValues() {
           
           <div className="relative lg:ml-12">
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
+              {/* Source: https://www.pexels.com/photo/3182781/ */}
               <Image
-                src="https://images.pexels.com/photos/3182781/pexels-photo-3182781.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                src="/image/about/our-values.webp"
                 alt="MIGHTYSCAPE software development team collaboration in Kerala office"
                 fill
                 className="object-cover"
