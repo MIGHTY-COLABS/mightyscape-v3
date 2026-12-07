@@ -1,11 +1,13 @@
 import './globals.css';
 import type { Metadata } from 'next';
+import { siteUrl, socialPreviewImage } from '@/lib/site-metadata';
 import { ThemeProvider } from '@/components/theme-provider';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: 'MIGHTYSCAPE - Leading Software Development Company in Kerala | IPTV & OTT Solutions',
   description: 'MIGHTYSCAPE is a premier software development company in Kerala, India, specialising in IPTV and OTT platform solutions, mobile and web app development, digital signage solutions, DRM, CDN, and custom software development services.',
   keywords: 'software development company in Kerala Kochi, IPTV and OTT platform solutions, mobile and web app development, digital signage solutions, DRM, CDN, custom software development in India, hospitality management software, enterprise solutions Kerala',
@@ -16,27 +18,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'MIGHTYSCAPE - Leading Software Development Company in Kerala | IPTV & OTT Solutions',
     description: 'Premier software development company in Kerala specialising in IPTV and OTT platform solutions, mobile and web app development, digital signage solutions, and custom software development services.',
-    url: 'https://mightyscape.com',
+    url: '/',
     siteName: 'MIGHTYSCAPE',
     locale: 'en_US',
     type: 'website',
-    images: [
-      {
-        url: '/image/Artboard%201.png',
-        width: 1200,
-        height: 630,
-        alt: 'MIGHTYSCAPE - Software Development Company in Kerala',
-      },
-    ],
+    images: [socialPreviewImage],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'MIGHTYSCAPE - Leading Software Development Company in Kerala',
     description: 'Premier software development company in Kerala specializing in IPTV and OTT platform solutions, mobile and web app development, and digital signage solutions.',
-    images: ['/image/Artboard%201.png'],
-  },
-  alternates: {
-    canonical: 'https://mightyscape.com',
+    images: [socialPreviewImage],
   },
 };
 

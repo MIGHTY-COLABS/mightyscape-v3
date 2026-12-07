@@ -19,8 +19,7 @@ export default function AboutPreview() {
           <div className="relative">
             <div className="about-story">
               <h2 className="text-3xl font-bold mb-6">
-                About MIGHTYSCAPE - Leading Software Development Company in
-                Kerala
+                About MIGHTYSCAPE - Crafting the future of digital entertainment
               </h2>
               <p className="text-muted-foreground mb-6">
                 We are a premier software development company in Kerala, India,

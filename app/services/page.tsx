@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import ServicesHero from "@/components/services/services-hero";
 import ServicesList from "@/components/services/services-list";
@@ -10,10 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom Software Development Services | Mobile & Web App Development - MIGHTYSCAPE",
     description: "Comprehensive software development services including custom development, mobile and web apps, cloud consulting, DRM solutions, and enterprise integration.",
-    url: "https://mightyscape.com/services",
+    url: "/services/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/services",
+    canonical: "/services/",
   },
 };
 

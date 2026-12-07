@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import ProductsHero from "@/components/products/products-hero";
 import ProductDetails from "@/components/products/product-details";
@@ -10,10 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "PureIPTV | OTT Platform Solutions | Digital Signage | Hospitality Software - MIGHTYSCAPE",
     description: "Discover MIGHTYSCAPE's innovative products: PureIPTV platform solutions, LiveLink OTT platform solutions, HostLink hospitality management software, and digital signage solutions.",
-    url: "https://mightyscape.com/products",
+    url: "/products/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/products",
+    canonical: "/products/",
   },
 };
 

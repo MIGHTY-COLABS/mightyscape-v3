@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import ContactHero from "@/components/contact/contact-hero";
 import ContactForm from "@/components/contact/contact-form";
@@ -10,10 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact MIGHTYSCAPE - Software Development Company in Kerala",
     description: "Get in touch with MIGHTYSCAPE for expert software development services including IPTV and OTT solutions, mobile and web app development.",
-    url: "https://mightyscape.com/contact",
+    url: "/contact/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/contact",
+    canonical: "/contact/",
   },
 };
 

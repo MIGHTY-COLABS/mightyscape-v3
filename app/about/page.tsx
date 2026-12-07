@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import AboutHero from "@/components/about/about-hero";
 import AboutValues from "@/components/about/about-values";
@@ -10,10 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About MIGHTYSCAPE - Premier Software Development Company in Kerala",
     description: "Discover the story behind MIGHTYSCAPE, a leading software development company in Kerala specializing in IPTV and OTT platform solutions, mobile and web app development.",
-    url: "https://mightyscape.com/about",
+    url: "/about/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/about",
+    canonical: "/about/",
   },
 };
 

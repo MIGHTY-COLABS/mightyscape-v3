@@ -1,8 +1,11 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy - MIGHTYSCAPE",
   description: "Privacy Policy for MIGHTYSCAPE's services and products.",
+  alternates: { canonical: "/privacy/" },
+  openGraph: { url: "/privacy/", images: [socialPreviewImage] },
 };
 
 export default function PrivacyPage() {

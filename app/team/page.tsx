@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import TeamHero from "@/components/team/team-hero";
 import TeamMembers from "@/components/team/team-members";
@@ -11,10 +12,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Our Expert Development Team - MIGHTYSCAPE Kerala",
     description: "Meet the talented team of developers, designers, and engineers behind MIGHTYSCAPE's innovative software solutions.",
-    url: "https://mightyscape.com/team",
+    url: "/team/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/team",
+    canonical: "/team/",
   },
 };
 

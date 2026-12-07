@@ -1,3 +1,4 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -10,10 +11,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Careers at MIGHTYSCAPE - Software Development Jobs in Kerala",
     description: "Join our team of expert developers and designers. Explore exciting career opportunities in software development, IPTV solutions, and mobile app development.",
-    url: "https://mightyscape.com/careers",
+    url: "/careers/",
+    images: [socialPreviewImage],
   },
   alternates: {
-    canonical: "https://mightyscape.com/careers",
+    canonical: "/careers/",
   },
 };
 

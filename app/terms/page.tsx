@@ -1,8 +1,11 @@
+import { socialPreviewImage } from "@/lib/site-metadata";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of Service - MIGHTYSCAPE",
   description: "Terms of Service for MIGHTYSCAPE's products and services.",
+  alternates: { canonical: "/terms/" },
+  openGraph: { url: "/terms/", images: [socialPreviewImage] },
 };
 
 export default function TermsPage() {

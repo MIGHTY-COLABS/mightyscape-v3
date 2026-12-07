@@ -1,59 +1,58 @@
 import { MetadataRoute } from 'next'
+import { siteUrl } from '@/lib/site-metadata'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://mightyscape.com'
-
   return [
     {
-      url: baseUrl,
+      url: `${siteUrl}/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 1,
     },
     {
-      url: `${baseUrl}/about`,
+      url: `${siteUrl}/about/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/products`,
+      url: `${siteUrl}/products/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/services`,
+      url: `${siteUrl}/services/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/team`,
+      url: `${siteUrl}/team/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/careers`,
+      url: `${siteUrl}/careers/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.5,
     },
     {
-      url: `${baseUrl}/contact`,
+      url: `${siteUrl}/contact/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.5,
     },
     {
-      url: `${baseUrl}/privacy`,
+      url: `${siteUrl}/privacy/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
     {
-      url: `${baseUrl}/terms`,
+      url: `${siteUrl}/terms/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.3,
