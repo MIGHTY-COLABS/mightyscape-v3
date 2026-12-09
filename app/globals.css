@@ -327,6 +327,86 @@
     background: hsl(var(--muted));
   }
 
+  .occasion-banner {
+    position: absolute;
+    z-index: 1;
+    inset: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    min-height: 2.375rem;
+    padding: .3rem .75rem;
+    border-bottom: 1px solid color-mix(in srgb, var(--occasion-light) 55%, transparent);
+    background: var(--occasion-surface);
+    color: var(--occasion-accent);
+    font-size: clamp(.75rem, 2.6vw, .875rem);
+    font-weight: 650;
+    text-align: center;
+  }
+
+  .occasion-banner svg {
+    width: .875rem;
+    height: .875rem;
+    flex: none;
+  }
+
+  .occasion-decoration {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .occasion-lights {
+    position: absolute;
+    z-index: 1;
+    top: .45rem;
+    right: 1.1rem;
+    left: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .occasion-lights span {
+    width: .45rem;
+    height: .52rem;
+    margin-top: var(--light-drop);
+    border-radius: 45% 45% 55% 55%;
+    background: #fff8df;
+    box-shadow: 0 0 0 1px var(--occasion-light), 0 0 10px 3px var(--occasion-light);
+    animation: occasion-twinkle 1.8s var(--light-delay) ease-in-out infinite alternate;
+  }
+
+  .occasion-snow {
+    position: absolute;
+    inset: .85rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    container-type: size;
+  }
+
+  .occasion-snow span {
+    position: absolute;
+    top: -.4rem;
+    left: var(--snow-left);
+    width: var(--snow-size);
+    height: var(--snow-size);
+    border-radius: 50%;
+    background: #fff9eb;
+    box-shadow: 0 0 .3rem var(--occasion-light);
+    animation: occasion-snowfall var(--snow-duration) var(--snow-delay) linear infinite;
+  }
+
+  .occasion-illustration {
+    position: absolute;
+    right: clamp(-.65rem, -1vw, -.25rem);
+    bottom: -.6rem;
+    width: clamp(6.5rem, 23vw, 10rem);
+    aspect-ratio: 1;
+    filter: drop-shadow(0 .45rem .55rem rgb(32 25 16 / .24));
+    animation: occasion-bob 3s ease-in-out infinite alternate;
+  }
+
   .page-intro {
     position: relative;
     isolation: isolate;
@@ -514,6 +594,22 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes occasion-twinkle {
+  from { opacity: .48; transform: scale(.78); }
+  to { opacity: 1; transform: scale(1.22); }
+}
+
+@keyframes occasion-snowfall {
+  0% { opacity: 0; transform: translate(0, 0); }
+  12%, 84% { opacity: .85; }
+  100% { opacity: 0; transform: translate(-1.2rem, 105cqh); }
+}
+
+@keyframes occasion-bob {
+  from { transform: translateY(0) rotate(-2deg); }
+  to { transform: translateY(-.65rem) rotate(2deg); }
+}
+
 @media (min-width: 64rem) {
   .hero-layout { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
   .section-heading { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -544,6 +640,15 @@
     animation-duration: .01ms !important;
     animation-delay: 0ms !important;
     transition-duration: .01ms !important;
+  }
+
+  .occasion-lights span,
+  .occasion-illustration {
+    animation: none;
+  }
+
+  .occasion-snow {
+    display: none;
   }
 }
 

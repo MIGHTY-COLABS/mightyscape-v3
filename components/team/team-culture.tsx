@@ -9,17 +9,15 @@ const culturePoints = [
     title: "Innovation Mindset",
     description:
       "We encourage creative thinking and exploration of new technologies to stay ahead of the curve.",
-    // Source: https://www.pexels.com/photo/7580637/
     image: "/image/team-culture/innovation.webp",
-    imageAlt: "Colleagues sharing ideas around a conference table",
+    imageAlt: "Developer working at a screen displaying code",
   },
   {
     title: "Continuous Learning",
     description:
       "We invest in our team's growth through training, conferences, and knowledge sharing sessions.",
-    // Source: https://www.pexels.com/photo/4308091/
     image: "/image/team-culture/learning.webp",
-    imageAlt: "Two coworkers reviewing a project together on a laptop",
+    imageAlt: "Presenter leading a training session for seated colleagues",
   },
   {
     title: "Work-Life Balance",

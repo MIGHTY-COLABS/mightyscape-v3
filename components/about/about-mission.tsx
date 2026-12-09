@@ -1,28 +1,36 @@
+import { Building2, Compass, Globe2, Layers, Sprout } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import styles from "./about-mission.module.css";
 
 const timeline = [
   {
     year: "2022",
+    icon: Sprout,
     title: "Born from Passion",
     description: "MIGHTYSCAPE began as a pursuit by engineers who believed technology should be more human. Fueled by late nights, bold ideas, and the belief that something meaningful was missing — we started building with love, not just logic."
   },
   {
     year: "2023",
+    icon: Layers,
     title: "Crafting the Core",
     description: "We weren't chasing trends — we were crafting tools we wished existed. This year was about shaping our identity, growing our team of passionate builders, and laying the foundation for products that solve real-world challenges with soul."
   },
   {
     year: "2024",
+    icon: Building2,
+    featured: true,
     title: "Official Foundation",
     description: "MIGHTYSCAPE PRIVATE LIMITED was officially founded. Not just a company — a collective of creators who care deeply about clients, users, and teammates. We made it official, but the heart remained the same."
   },
   {
     year: "2025",
+    icon: Compass,
     title: "Driven by Purpose",
     description: "With products like PureIPTV, LIVELINK OTT, HostLink, and Digital Signage evolving fast, our mission became clearer: to build with purpose, to serve with integrity, and to always put people — clients and teammates — at the center of every line of code."
   },
   {
     year: "2026",
+    icon: Globe2,
     title: "Market Expansion & Client Success",
     description: "Successfully launched our suite of platforms — PureIPTV, LiveLink OTT, HostLink, and Digital Signage — to the global market, delivering exceptional experiences to delighted clients and thousands of happy daily users."
   }
@@ -76,36 +84,29 @@ export default function AboutMission() {
           </div>
         </div>
         
-        <h3 className="text-2xl font-bold mb-8 text-center">
-          Our Journey
-        </h3>
-        
-        <div className="relative max-w-3xl mx-auto">
-          <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-[2px] bg-border" />
-          
-          {timeline.map((item, index) => (
-            <div
-              key={item.year}
-              className={`relative mb-12 flex ${
-                index % 2 === 0 ? "md:justify-start" : "md:justify-end"
-              } justify-center`}
-            >
-              <div className="flex md:w-1/2 md:max-w-xs">
-                <div className={`flex flex-col ${index % 2 === 0 ? "md:items-end md:text-right" : "md:items-start"} items-center`}>
-                  <div className="absolute left-1/2 transform -translate-x-1/2 -translate-y-1 w-5 h-5 rounded-full bg-primary border-4 border-background" />
-                  
-                  <div className="bg-card border rounded-lg p-4 shadow-sm relative">
-                    <span className="inline-block px-2 py-1 rounded bg-primary/10 text-primary text-xs font-semibold mb-2">
-                      {item.year}
-                    </span>
-                    <h4 className="font-semibold mb-1">{item.title}</h4>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
-                  </div>
+        <section className={styles.journey} aria-labelledby="journey-heading">
+          <div className={styles.intro}>
+            <h3 id="journey-heading" className={`${styles.heading} text-3xl font-bold`}>
+              <span className={styles.eyebrow}>Our Journey</span>
+              <span>From Passion to Possibility</span>
+            </h3>
+            <p>A journey of ideas, people, and purpose — building technology that creates real impact.</p>
+          </div>
+
+          <ol className={styles.timeline} role="list">
+            {timeline.map(({ year, icon: Icon, title, description, featured }) => (
+              <li key={year} className={featured ? styles.featured : undefined}>
+                <div className={styles.milestone}>
+                  <span className={styles.icon}><Icon aria-hidden="true" /></span>
+                  <time dateTime={year}>{year}</time>
                 </div>
-              </div>
-            </div>
-          ))}
-        </div>
+                <span className={styles.track} aria-hidden="true" />
+                <h4>{title}</h4>
+                <p>{description}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
       </div>
     </section>
   );
